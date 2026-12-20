@@ -1,0 +1,27 @@
+{
+  "name": "@lemon/mobile-shell",
+  "version": "0.1.0",
+  "description": "Shared Capacitor 9 mobile shell, native bridge, LAN/Tailscale network manager, Share Intent bridge, mobile base CSS, and APK build script for LemonStack apps",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./styles/mobile-base.css": "./styles/mobile-base.css"
+  },
+  "files": [
+    "dist",
+    "styles",
+    "android",
+    "scripts",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs"
+  }
+}
